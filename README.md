@@ -119,6 +119,50 @@ python3 read_binary_logs.py partitions/flipkart-bangalore_ERROR.bin
 7. Store logs in binary files.
 8. Read binary files using the reader program.
 
+
+
+# week-3
+# MiniSparkRDD
+
+MiniSparkRDD is a Python project that demonstrates the basic concepts of Apache Spark's Resilient Distributed Dataset (RDD). It provides a simple custom RDD implementation to perform data processing without using Apache Spark.
+
+## Features
+- Load CSV datasets
+- Custom RDD implementation
+- Filter and Map transformations
+- Simple DAG execution
+- Easy to understand
+
+## Project Structure
+```
+MiniSparkRDD/
+│── Data/
+│── src/
+│── main.py
+│── README.md
+```
+
+## Requirements
+- Python 3.x
+- VS Code (Optional)
+
+## How to Run
+1. Clone the repository.
+2. Open the project in VS Code or any Python IDE.
+3. Run the following command:
+
+```bash
+python main.py
+```
+
+## Output
+The program loads a CSV dataset, applies RDD transformations like filtering and mapping, and displays the processed results.
+
+## Technologies Used
+- Python
+- CSV
+- Object-Oriented Programming (OOP)
+- RDD Concepts
 ## Conclusion
 
 This project demonstrates the concepts of multithreading, socket programming, regular expression validation, binary file handling, and dynamic log partitioning. It provides a simple simulation of a real-time distributed log aggregation system.
